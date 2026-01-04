@@ -1,0 +1,16 @@
+langchain-openai
+langchain
+python-dotenv 
+langchain_community
+langchain_core
+streamlit
+langchain-groq
+langchain_huggingface
+arxiv
+wikipedia
+mysql-connector-python 
+SQLAlchemy
+validators==0.28.1
+youtube_transcript_api
+unstructured
+pytube
